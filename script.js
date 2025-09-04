@@ -91,7 +91,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const body = encodeURIComponent(
         `Name: ${nameInput.value}\nEmail: ${emailInput.value}\n\nMessage:\n${messageInput.value}`,
       )
-      const mailtoLink = `mailto:ogollaabraham@gmail.com?subject=${subject}&body=${body}`
+      const mailtoLink = `mailto:ogollaabraham18@gmail.com?subject=${subject}&body=${body}`
 
       // Open email client
       window.location.href = mailtoLink
